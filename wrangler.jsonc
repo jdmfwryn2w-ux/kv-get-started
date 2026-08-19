@@ -15,6 +15,8 @@
 		"binding": "USER_NOTIFICATION",
 		// Create your own KV namespace and replace this id with its id:
 		// https://developers.cloudflare.com/kv/get-started/
+		// (Original example id, kept for the live demo — restore here to redeploy it:
+		//  866d0d98718c424d874c99b118e4340f)
 		"id": "<your-kv-namespace-id>"
 		}
 	]
