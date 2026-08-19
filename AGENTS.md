@@ -40,7 +40,7 @@ All commands run from the repository root.
 
 ## Conventions & Notes
 
-- **KV binding:** The Worker accesses KV via `env.USER_NOTIFICATION` (a `KVNamespace`). The binding name and namespace id are declared in `wrangler.jsonc` under `kv_namespaces`. When customizing, update both the binding name in `src/index.ts`'s `Env` interface and in `wrangler.jsonc`.
+- **KV binding:** The Worker accesses KV via `env.USER_NOTIFICATION` (a `KVNamespace`). The binding is declared in `wrangler.jsonc` under `kv_namespaces`. The committed `id` is a **placeholder** (`<your-kv-namespace-id>`) — create your own KV namespace (see the [KV Get Started guide](https://developers.cloudflare.com/kv/get-started/)) and replace it before deploying. When customizing the binding name, update it in both `src/index.ts`'s `Env` interface and `wrangler.jsonc`.
 - **Handler pattern:** `src/index.ts` exports an `ExportedHandler<Env>` object with a `fetch` handler using `satisfies`. Follow this pattern when extending.
 - **Local KV:** During `wrangler dev`, KV is simulated locally. To use a real namespace locally, configure it via `wrangler` or the Wrangler UI; otherwise a local persisted state is used.
 - **No build step:** The Worker is TypeScript served directly by Wrangler (no bundler). `tsconfig.json` has `noEmit: true` — type-checking only.
