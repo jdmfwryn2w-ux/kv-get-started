@@ -5,6 +5,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "kv-get-started",
+	"account_id": "d0188beecf6702f620d9b93258f6f40b",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-03-27",
 	"observability": {
